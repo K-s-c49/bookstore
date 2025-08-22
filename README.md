@@ -46,8 +46,8 @@ Bookstore/
 
 ⚙️ Installation & Setup
 1️⃣ Clone the repository
-git clone https://github.com/your-username/bookstore-mern.git
-cd bookstore-mern
+git clone https://github.com/K-s-c49/bookstore.git
+cd bookstore
 
 2️⃣ Install dependencies
 Backend
